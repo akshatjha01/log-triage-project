@@ -1,0 +1,21 @@
+2026-11-29 18:39:18,339 INFO EXTRACT: 865 raw rows from auth, firewall, app
+2026-11-29 18:39:18,429 INFO TRANSFORM: quality {'missing': 867, 'duplicates': 7, 'outliers': 24}
+2026-11-29 18:39:18,432 INFO TRANSFORM: 855 clean events
+2026-11-29 18:39:18,465 INFO LOAD: 3 leads in local store
+2026-11-29 18:39:18,778 INFO LOAD: events -> sqlite:///triage.db (855 rows)
+2026-11-29 18:39:18,782 INFO LOAD: leads -> sqlite:///triage.db (3 rows)
+2026-11-29 18:39:18,784 INFO LOAD: lead_evidence -> sqlite:///triage.db (119 rows)
+2026-11-29 19:22:25,928 INFO EXTRACT: 865 raw rows from auth, firewall, app
+2026-11-29 19:22:25,999 INFO TRANSFORM: quality {'missing': 867, 'duplicates': 7, 'outliers': 24}
+2026-11-29 19:22:26,002 INFO TRANSFORM: 855 clean events
+2026-11-29 19:22:26,034 INFO LOAD: 3 leads in local store
+2026-11-29 19:22:26,605 INFO LOAD: events -> localhost:5432/de_lab (855 rows)
+2026-11-29 19:22:26,610 INFO LOAD: leads -> localhost:5432/de_lab (3 rows)
+2026-11-29 19:22:26,614 INFO LOAD: lead_evidence -> localhost:5432/de_lab (119 rows)
+2026-11-29 20:00:37,195 INFO EXTRACT: 865 raw rows from auth, firewall, app
+2026-11-29 20:00:37,264 INFO TRANSFORM: quality {'missing': 867, 'duplicates': 7, 'outliers': 24}
+2026-11-29 20:00:37,267 INFO TRANSFORM: 855 clean events
+2026-11-29 20:00:37,305 INFO LOAD: 3 leads in local store
+2026-11-29 20:00:37,562 INFO LOAD: events -> localhost:5432/de_lab (855 rows)
+2026-11-29 20:00:37,573 INFO LOAD: leads -> localhost:5432/de_lab (3 rows)
+2026-11-29 20:00:37,584 INFO LOAD: lead_evidence -> localhost:5432/de_lab (119 rows)

@@ -1,0 +1,4 @@
+lead_id,src_ip,host,first_seen,last_seen,failures,users_targeted,fw_blocks,compromised,score,priority,summary,status,country,asn,reputation
+3,203.0.113.45,web01,2026-11-10 09:20:07+00:00,2026-11-10 09:27:34+00:00,24,1,25,True,107,Critical,24 failed logins; 1 user(s) targeted; 25 firewall blocks; successful login as admin after failures; followed by DATA_EXPORT/PRIV_CHANGE,New,United States,,unknown
+2,198.51.100.77,vpn01,2026-11-10 12:40:24+00:00,2026-11-10 13:00:19+00:00,21,7,21,False,63,Critical,21 failed logins; 7 user(s) targeted; 21 firewall blocks,New,Romania,,unknown
+1,192.0.2.99,db01,2026-11-10 15:12:44+00:00,2026-11-10 15:17:23+00:00,6,1,19,False,28,Medium,6 failed logins; 1 user(s) targeted; 19 firewall blocks,New,Brazil,AS-CLOUDX,suspicious
